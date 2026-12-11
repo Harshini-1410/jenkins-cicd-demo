@@ -28,9 +28,11 @@ pipeline {
 
         stage('Success') {
             steps {
-                echo 'GitHub CI/CD Pipeline Successful!'
+                echo 'GitHub CI-CD Pipeline Successful!'
                 echo 'Webhook test successful!'
+                echo 'Automatic GitHub webhook trigger working!'
             }
         }
     }
 }
+
