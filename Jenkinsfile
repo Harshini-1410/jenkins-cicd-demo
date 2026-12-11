@@ -29,6 +29,7 @@ pipeline {
         stage('Success') {
             steps {
                 echo 'GitHub CI/CD Pipeline Successful!'
+                echo 'Webhook test successful!'
             }
         }
     }
