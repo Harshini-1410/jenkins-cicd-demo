@@ -33,6 +33,15 @@ pipeline {
                 echo 'Automatic GitHub webhook trigger working!'
             }
         }
+
+        stage('Deploy Website') {
+            steps {
+                echo 'Starting automatic website deployment...'
+
+                build job: 'HTML-Website-Deployment',
+                      wait: true
+            }
+        }
     }
 }
 
